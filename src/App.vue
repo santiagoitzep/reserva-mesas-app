@@ -2,9 +2,9 @@
 <template>
   <div class="min-h-screen bg-gray-100 p-6">
     <div v-if="!usuarioRegistrado" class="max-w-md mx-auto bg-white p-6 rounded shadow">
-      <h1 class="text-2xl font-bold mb-4 text-center">Registro de Usuario</h1>
-      <input v-model="nombre" type="text" placeholder="Nombre completo" class="input mb-2" />
-      <input v-model="catalogo" type="text" placeholder="Número de catálogo" class="input mb-4" />
+      <h1 class="text-2xl font-bold mb-4 text-center">Registro Maquina licencia</h1>
+      <input v-model="PC-LAPTO CONTRASEÑA" type="text" placeholder="Nombre completo" class="input mb-2" />
+      <input v-model="CONTRASEÑA" type="text" placeholder="Número de catálogo" class="input mb-4" />
       <button @click="registrarUsuario" class="btn">Registrar</button>
     </div>
 
@@ -12,7 +12,7 @@
       <h1 class="text-2xl font-bold mb-4 text-center">Reserva de Mesas y Sillas</h1>
 
       <div class="mb-6">
-        <h2 class="text-lg font-semibold mb-2">Selecciona una mesa</h2>
+        <h2 class="text-lg font-semibold mb-2">Selecciona una Oficina</h2>
         <button
           v-for="mesa in mesas"
           :key="mesa"
