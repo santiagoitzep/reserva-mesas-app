@@ -2,7 +2,7 @@
 <template>
   <div class="min-h-screen bg-gray-100 p-6">
     <div v-if="!usuarioRegistrado" class="max-w-md mx-auto bg-white p-6 rounded shadow">
-      <h1 class="text-2xl font-bold mb-4 text-center">Registro Maquina licencia</h1>
+      <h1 class="text-2xl font-bold mb-4 text-center">Registro Maquina licencia ESET</h1>
       <input v-model="PC-LAPTO CONTRASEÑA" type="text" placeholder="Nombre completo" class="input mb-2" />
       <input v-model="CONTRASEÑA" type="text" placeholder="Número de catálogo" class="input mb-4" />
       <button @click="registrarUsuario" class="btn">Registrar</button>
